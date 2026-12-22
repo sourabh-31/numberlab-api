@@ -585,8 +585,3 @@ Computer Science & Engineering | DevOps & Cloud Infrastructure Enthusiast
 - GitHub: [@sourabh-31](https://github.com/sourabh-31)
 - Project: [NumberLab API](https://github.com/sourabh-31/numberlab-api)
 
----
-
-<p align="center">
-  <b>Built to explore how applications move from code to deployment, and how they are monitored in production-style environments. 🚀</b>
-</p>
